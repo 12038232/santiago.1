@@ -9,7 +9,7 @@ public class CuentaBancaria {
         if (monto <= 0) {
             throw new IllegalArgumentException("El monto a depositar debe ser positivo.");
         }
-        saldo += monto;
+        saldo += monto
     }
 
     public void retirar(double monto) {
